@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BRUTALIST / PROJECT V.1</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Use a stark, bold font configuration -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+        
+        /* Apply a default brutalist style */
+        body {
+            font-family: 'Space Mono', monospace;
+            cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 16 16"><rect width="16" height="16" fill="black"/></svg>'), auto;
+        }
+
+        .brutalist-container {
+            border: 8px solid black;
+            box-shadow: 12px 12px 0px black;
+        }
+
+        .brutalist-button {
+            border: 4px solid black;
+            padding: 0.75rem 1.5rem;
+            transition: all 0.1s;
+        }
+
+        .brutalist-button:hover {
+            transform: translate(2px, 2px);
+            box-shadow: 2px 2px 0px black;
+        }
+
+        /* Enforce hard edges */
+        * {
+            border-radius: 0 !important;
+        }
+    </style>
+</head>
+<body class="bg-white text-black min-h-screen">
+
+    <!-- Header / Navigation Bar -->
+    <!-- Minimalist, high-contrast navigation -->
+    <header class="sticky top-0 bg-white z-10 border-b-8 border-black p-4 flex justify-between items-start">
+        <div class="text-3xl font-black tracking-tighter">PROJECT.01</div>
+        <nav class="space-x-4 text-xl font-bold">
+            <a href="#about" class="hover:text-red-600">ABOUT</a>
+            <a href="#projects" class="hover:text-red-600">PROJECTS</a>
+            <a href="#services" class="hover:text-red-600">SERVICES</a>
+            <a href="#contact" class="hover:text-red-600">CONTACT</a>
+        </nav>
+    </header>
+
+    <main class="max-w-7xl mx-auto p-4 md:p-12">
+
+        <!-- 1. HERO SECTION: Giant Text -->
+        <section id="hero" class="mb-24 py-16 md:py-32 bg-yellow-400 border-8 border-black">
+            <div class="p-4 md:p-8">
+                <h1 class="text-4xl sm:text-7xl lg:text-9xl font-black uppercase leading-none tracking-tighter">
+                    <span class="block">DESIGN</span>
+                    <span class="block ml-0 sm:ml-12 lg:ml-24 text-red-600">IS</span>
+                    <span class="block">A WEAPON.</span>
+                </h1>
+                <p class="mt-8 text-xl md:text-3xl font-bold max-w-2xl">
+                    Brutalist Manifesto: Maximum Impact, Zero Apologies. No rounded corners. No smooth transitions. Just data.
+                </p>
+            </div>
+        </section>
+
+        <!-- 2. ABOUT SECTION: Raw Block Layout -->
+        <section id="about" class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-24">
+            <div class="col-span-1 md:col-span-2 brutalist-container bg-white p-8 md:p-12">
+                <h2 class="text-5xl font-extrabold mb-6 border-b-4 border-black pb-2">WHO ARE WE.</h2>
+                <p class="text-lg leading-relaxed">
+                    ENTITY [001] operates outside the conventional creative structure. We reject visual comfort in favor of absolute functional transparency. Our work is a direct command, not an invitation. We build systems that resist decay, aesthetically and technically. This platform is a declaration of our intent.
+                </p>
+                <div class="mt-8 flex justify-end">
+                    <button class="brutalist-button bg-black text-white text-xl font-bold hover:bg-gray-800">
+                        ACCESS MANIFESTO &gt;
+                    </button>
+                </div>
+            </div>
+            <div class="col-span-1 bg-red-600 p-8 md:p-12 border-8 border-black text-white brutalist-container">
+                <h3 class="text-3xl font-black mb-4">LATEST REPORT</h3>
+                <p class="text-lg">
+                    Q4 2024: 100% adherence to Brutalist principles. Output increased by 40%. Client conversion rate: secondary metric. Aesthetic integrity: non-negotiable.
+                </p>
+            </div>
+        </section>
+
+        <!-- 3. PROJECTS SECTION: Big Rectangular Containers -->
+        <section id="projects" class="mb-24">
+            <h2 class="text-6xl font-black mb-12 text-center border-t-8 border-black pt-4">PROJECTS // DATA STREAM</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+                
+                <!-- Project 1 -->
+                <div class="brutalist-container bg-gray-100 p-8 hover:bg-black hover:text-white transition-colors duration-100">
+                    <span class="text-5xl font-black block mb-4 border-b-4 border-black hover:border-white pb-2">PROJECT: NEST</span>
+                    <p class="text-lg mb-4">Architecture redesign for decentralized data storage. Focus on maximal storage density and minimum user interface friction. Status: Operational.</p>
+                    <a href="#" class="text-red-600 font-bold hover:underline block mt-4 text-xl">VIEW SCHEMA &gt;</a>
+                </div>
+
+                <!-- Project 2 (Intentional Asymmetry: Different background color and heavier border) -->
+                <div class="brutalist-container bg-red-600 text-white p-8 border-black border-[12px] hover:bg-red-800 transition-colors duration-100">
+                    <span class="text-5xl font-black block mb-4 border-b-4 border-white pb-2">PROJECT: GHOST</span>
+                    <p class="text-lg mb-4">A high-contrast visual identity system for a post-net neutrality organization. Identity is mutable and self-erasing. Status: Complete.</p>
+                    <a href="#" class="text-yellow-400 font-bold hover:underline block mt-4 text-xl">ACCESS LOGS &gt;</a>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="brutalist-container bg-gray-100 p-8 hover:bg-black hover:text-white transition-colors duration-100">
+                    <span class="text-5xl font-black block mb-4 border-b-4 border-black hover:border-white pb-2">PROJECT: GRID</span>
+                    <p class="text-lg mb-4">Development of a text-only, command-line portfolio framework. Eliminates all unnecessary load time. Status: Prototype deployed.</p>
+                    <a href="#" class="text-red-600 font-bold hover:underline block mt-4 text-xl">TEST FRAMEWORK &gt;</a>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="brutalist-container bg-gray-100 p-8 hover:bg-black hover:text-white transition-colors duration-100">
+                    <span class="text-5xl font-black block mb-4 border-b-4 border-black hover:border-white pb-2">PROJECT: NULL</span>
+                    <p class="text-lg mb-4">A social media aggregator designed with zero user customization. Maximum efficiency in content consumption. Status: Vetting phase.</p>
+                    <a href="#" class="text-red-600 font-bold hover:underline block mt-4 text-xl">REVIEW DATA &gt;</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. SERVICES/PRICING: Simple Text-Only Area -->
+        <section id="services" class="mb-24 bg-black text-white p-8 md:p-16 border-8 border-yellow-400">
+            <h2 class="text-6xl font-black mb-10 border-b-4 border-white pb-2">SERVICE MATRIX</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                
+                <!-- Service 1 -->
+                <div class="border-l-4 border-white pl-4">
+                    <h3 class="text-3xl font-bold mb-2 text-yellow-400">CORE [DESIGN]</h3>
+                    <p>Static visual identity. No animation. Print ready. Deliverable: 72 hours.</p>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="border-l-4 border-white pl-4">
+                    <h3 class="text-3xl font-bold mb-2">SYSTEM [WEB]</h3>
+                    <p>Single-page architecture. Pure HTML/CSS. Zero dependencies. Deliverable: 1 week.</p>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="border-l-4 border-white pl-4">
+                    <h3 class="text-3xl font-bold mb-2 text-yellow-400">ANALYSIS [DATA]</h3>
+                    <p>Content structure deconstruction. SEO negation strategy. Deliverable: Variable.</p>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="border-l-4 border-white pl-4">
+                    <h3 class="text-3xl font-bold mb-2">SUPPORT [LEVEL 3]</h3>
+                    <p>Direct terminal access. High-priority response. Price: Non-negotiable.</p>
+                </div>
+
+            </div>
+            <p class="mt-12 text-xl font-bold text-yellow-400">
+                To initiate a project, submit a plaintext request with Subject: INITIATE.
+            </p>
+        </section>
+    
+    </main>
+
+    <!-- 5. FOOTER: Minimalist Links -->
+    <footer id="contact" class="bg-black text-white p-8 md:p-12 border-t-8 border-red-600">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center text-lg font-mono">
+            
+            <!-- Contact Info / Statement -->
+            <div class="mb-4 md:mb-0">
+                © 2025 ENTITY [001] — ALL RIGHTS RESERVED.
+            </div>
+
+            <!-- Minimalist Link Group -->
+            <div class="space-x-6">
+                <a href="mailto:contact@brutalist.com" class="hover:text-red-600">EMAIL.</a>
+                <a href="#" class="hover:text-red-600">POLICY.</a>
+                <a href="#" class="hover:text-red-600">SITEMAP.TXT</a>
+            </div>
+            
+        </div>
+    </footer>
+
+</body>
+</html>
